@@ -186,10 +186,12 @@ of access is a superset of the permissions available to the level(s) below it
 in the hierarchy. Here's an overview of the structure, permissions, and
 associated teams:
 
-- Technical Committee – admin permissions across all Express orgs (Expressjs,
-  jshttp, pillarjs). Highest level of access, owner permissions on repos and
-  orgs. TC members will be added to a GitHub team in each org, and permissions
-  will be granted to the team.
+- Technical Committee – admin permissions across all Express orgs
+  ([expressjs](https://github.com/expressjs),
+  [jshttp](https://github.com/jshttp),
+  [pillarjs](https://github.com/pillarjs)). Highest level of access, owner
+  permissions on repos and orgs. TC members will be added to a GitHub team in
+  each org, and permissions will be granted to the team.
 
 - Project Captain – admin permissions on a specific repo. Permissions similar
   to TC, but scoped to a specific repo not an entire org. Permissions must be
@@ -202,8 +204,9 @@ associated teams:
   org who have a commit bit for one or more repos can be members.
 
 - Triager – can close/tag/manage issues/discussions across all orgs. See the
-  Triager Guide for more information. Triagers will be added to a GitHub team
-  in each org, and permissions will be granted to the team.
+  [Triager Guide](https://github.com/expressjs/discussions/blob/HEAD/docs/TRIAGER_GUIDE.md)
+  for more information. Triagers will be added to a GitHub team in each org,
+  and permissions will be granted to the team.
 
 The original author of Express is [TJ Holowaychuk](https://github.com/tj)
 
