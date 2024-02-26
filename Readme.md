@@ -190,8 +190,7 @@ associated teams:
   ([expressjs](https://github.com/expressjs),
   [jshttp](https://github.com/jshttp),
   [pillarjs](https://github.com/pillarjs)). Highest level of access, owner
-  permissions on repos and orgs. TC members will be added to a GitHub team in
-  each org, and permissions will be granted to the team.
+  permissions on repos and orgs.
 
 - Project Captain – admin permissions on a specific repo. Permissions similar
   to TC, but scoped to a specific repo not an entire org. Permissions must be
