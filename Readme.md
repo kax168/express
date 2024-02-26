@@ -194,13 +194,13 @@ associated teams:
 
 - Project Captain – admin permissions on a specific repo. Permissions similar
   to TC, but scoped to a specific repo not an entire org. Permissions must be
-  applied manually to a Project Captain user as a result. Creating a GitHub
+  applied individually to a Project Captain user as a result. Creating a GitHub
   team for this is optional, as the permissions are not applied at the team
   level.
 
 - Committer – commit bit on a given repo or repos. Permissions must be applied
-  manually. GitHub team here is optional, but recommended. All members of the
-  org who have a commit bit for one or more repos can be members.
+  individually to the user. GitHub team here is optional, but recommended. All
+  members of the org who have a commit bit for one or more repos can be members.
 
 - Triager – can close/tag/manage issues/discussions across all orgs. See the
   [Triager Guide](https://github.com/expressjs/discussions/blob/HEAD/docs/TRIAGER_GUIDE.md)
